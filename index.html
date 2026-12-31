@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Handmade ceramics and ceramic jewelry." />
+  <title>Worker Bee Ceramics — Handmade Pottery & Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Small-batch ceramics · Made slowly, made to be used</div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Worker Bee Ceramics home">WORKER BEE CERAMICS</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#work">Ceramic work</a>
+      <a href="#jewelry">Jewelry</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-shop" href="#jewelry">Shop <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">HANDMADE IN LOS ANGELES</p>
+        <h1>Objects for<br><em>everyday wonder.</em></h1>
+        <p class="hero-intro">Thoughtful ceramics shaped by hand, curiosity, and a love of the everyday. One-of-a-kind forms, useful objects, and small things to keep close.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#work">Explore the work</a><a class="text-link" href="#jewelry">Shop ceramic jewelry ↗</a></div>
+      </div>
+      <div class="hero-image image-slot" data-label="Replace with your favorite studio or pottery photograph">
+        <img src="assets/hero-placeholder.svg" alt="Placeholder for a photograph of handmade ceramic work">
+        <span class="image-note">YOUR PHOTO HERE</span>
+      </div>
+      <div class="hero-caption">Handmade forms · Small batches · Everyday rituals</div>
+    </section>
+
+    <section class="intro-strip">
+      <p>Clay, color, texture, and the beauty of things made by hand.</p>
+      <span>01 — THE STUDIO</span>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-heading">
+        <div><p class="eyebrow">A COLLECTION OF FORMS</p><h2>Ceramic work</h2></div>
+        <p class="section-description">Functional pieces and explorations in shape, surface, and glaze. Made to bring a little attention to ordinary moments.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-card-large"><div class="photo-frame"><img src="assets/work-bowls.svg" alt="Placeholder photograph of ceramic bowls"><span class="image-note">REPLACE PHOTO</span></div><div class="card-meta"><h3>Bowls & vessels</h3><span>01 / FUNCTIONAL</span></div></article>
+        <article class="work-card"><div class="photo-frame"><img src="assets/work-texture.svg" alt="Placeholder photograph of glaze and surface details"><span class="image-note">REPLACE PHOTO</span></div><div class="card-meta"><h3>Surface & texture</h3><span>02 / EXPERIMENTS</span></div></article>
+        <article class="work-card"><div class="photo-frame"><img src="assets/work-forms.svg" alt="Placeholder photograph of sculptural ceramic forms"><span class="image-note">REPLACE PHOTO</span></div><div class="card-meta"><h3>One-of-a-kind forms</h3><span>03 / STUDIO WORK</span></div></article>
+      </div>
+    </section>
+
+    <section class="jewelry-section" id="jewelry">
+      <div class="jewelry-intro"><p class="eyebrow">SMALL OBJECTS, CLOSE TO YOU</p><h2>Ceramic<br><em>jewelry</em></h2><p>A playful collection of wearable ceramic pieces. Each one carries its own color, texture, and little variations from the making process.</p><a class="button button-light" href="#shop-grid">Explore the jewelry</a></div>
+      <div class="jewelry-feature image-slot"><img src="assets/jewelry-feature.svg" alt="Placeholder photograph of ceramic jewelry"><span class="image-note">YOUR JEWELRY PHOTO HERE</span></div>
+    </section>
+
+    <section class="section shop-section" id="shop-grid">
+      <div class="section-heading shop-heading"><div><p class="eyebrow">THE ONLINE SHOP</p><h2>Find a little something.</h2></div><p class="section-description">Small batches and one-of-a-kind pieces. Availability is updated as new work comes out of the studio.</p></div>
+      <div class="filters" role="group" aria-label="Filter jewelry"><button class="filter active" data-filter="all">All pieces</button><button class="filter" data-filter="earrings">Earrings</button><button class="filter" data-filter="pendants">Pendants</button><button class="filter" data-filter="necklaces">Necklaces</button></div>
+      <div class="product-grid">
+        <article class="product" data-category="earrings"><div class="product-photo"><img src="assets/product-earrings.svg" alt="Placeholder product photo for ceramic earrings"><span class="image-note">EDIT PHOTO</span><span class="stock-tag">READY TO SHIP</span></div><div class="product-info"><div><h3>Organic form earrings</h3><p>Glazed ceramic · Stainless steel posts</p></div><strong>$38</strong></div><button class="add-button" data-product="Organic form earrings">Inquire / purchase ↗</button></article>
+        <article class="product" data-category="pendants"><div class="product-photo"><img src="assets/product-pendant.svg" alt="Placeholder product photo for ceramic pendant"><span class="image-note">EDIT PHOTO</span><span class="stock-tag made">MADE TO ORDER</span></div><div class="product-info"><div><h3>Soft-edged pendant</h3><p>Hand-formed ceramic · Cord included</p></div><strong>$46</strong></div><button class="add-button" data-product="Soft-edged pendant">Inquire / purchase ↗</button></article>
+        <article class="product" data-category="necklaces"><div class="product-photo"><img src="assets/product-necklace.svg" alt="Placeholder product photo for ceramic necklace"><span class="image-note">EDIT PHOTO</span><span class="stock-tag">READY TO SHIP</span></div><div class="product-info"><div><h3>Little landscape necklace</h3><p>Glazed ceramic · Adjustable chain</p></div><strong>$52</strong></div><button class="add-button" data-product="Little landscape necklace">Inquire / purchase ↗</button></article>
+      </div>
+      <p class="shop-footnote">The products, prices, photos, and availability shown here are editable examples—not live inventory.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-photo image-slot"><img src="assets/about-placeholder.svg" alt="Placeholder photograph of the artist working in the studio"><span class="image-note">A PHOTO OF YOU / YOUR PROCESS</span></div>
+      <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT THE MAKER</p><h2>Made by hand,<br><em>with intention.</em></h2><p>I'm an artist and maker drawn to the possibilities of clay: its patience, its surprises, and the way a small shift in color or form can change how an object feels.</p><p>This space is a growing collection of work from the studio. Thank you for being here and for supporting handmade things.</p><a class="text-link" href="#contact">Get in touch ↗</a></div>
+    </section>
+
+    <section class="contact-section" id="contact"><p class="eyebrow">QUESTIONS, COMMISSIONS, OR JUST SAY HELLO</p><h2>Let's connect.</h2><p>For questions about a piece, custom work, or studio updates, send a note.</p><a class="button button-dark" href="mailto:hello@example.com">Email the studio</a><p class="social-placeholder">Instagram · <a href="#contact">@yourhandle</a></p></section>
+  </main>
+
+  <footer class="footer"><a class="wordmark" href="#home">WORKER BEE CERAMICS</a><span>Handmade with care · Los Angeles, CA</span><a href="#home">Back to top ↑</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
