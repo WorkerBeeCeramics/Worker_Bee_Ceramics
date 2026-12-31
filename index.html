@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Worker Bee Ceramics</title>
+  <meta name="description" content="Handmade ceramics by Worker Bee Ceramics. Browse the pieces and email to ask about one.">
+  <meta name="theme-color" content="#26130b">
+  <!-- Link previews need full web addresses. If your domain changes, update the two addresses below. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Worker Bee Ceramics">
+  <meta property="og:title" content="Worker Bee Ceramics">
+  <meta property="og:description" content="Handmade ceramics by Worker Bee Ceramics. Browse the pieces and email to ask about one.">
+  <meta property="og:url" content="https://workerbeeceramics.com/">
+  <meta property="og:image" content="https://workerbeeceramics.com/images/site/link-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nested pale blue and green ceramic bowls seen from above on a dark wooden table">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/site/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/site/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="images/site/apple-touch-icon.png">
+  <link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shipping.html">Shipping and returns</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <img src="images/site/hero.jpg" width="1577" height="1600" fetchpriority="high" alt="Pale blue and green bowls nested in concentric rings, seen from above on a dark wooden table">
+      <div class="hero-text">
+        <h1>Worker Bee Ceramics</h1>
+        <p>Handmade ceramics. See one you like? Email to ask about it.</p>
+      </div>
+    </div>
+    <section class="shop" aria-labelledby="shop-title">
+      <div class="shop-bar">
+        <h2 id="shop-title">Pieces</h2>
+        <div class="filter" id="filter" role="group" aria-label="Filter by category" hidden></div>
+      </div>
+      <p class="visually-hidden" id="count" role="status"></p>
+      <ul class="shelf" id="shelf"></ul>
+      <noscript><p class="notice">This page needs JavaScript to show the pieces. Turn it on, or email the address below to ask what is available.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Questions? Email <a data-email href="mailto:naomifield7@gmail.com">naomifield7@gmail.com</a></p>
+    <!-- Instagram and other links appear here once they are added in js/site.js -->
+    <ul class="social" data-links hidden></ul>
+  </footer>
+  <script src="js/site.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

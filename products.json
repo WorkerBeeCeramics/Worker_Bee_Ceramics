@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ringed-vase",
+    "name": "Ringed vase",
+    "price": null,
+    "status": "available",
+    "category": "Vases",
+    "dimensions": "[TO FILL IN]",
+    "materials": "[TO FILL IN]",
+    "care": {
+      "food": "[TO FILL IN]",
+      "dishwasher": "[TO FILL IN]",
+      "microwave": "[TO FILL IN]"
+    },
+    "description": "Five stacked rings in a glossy, deep blue.",
+    "photos": [
+      {
+        "src": "images/pieces/ringed-vase-1.jpg",
+        "width": 1600,
+        "height": 1600,
+        "alt": "Glossy deep blue vase shaped like five stacked rings, on a wooden table"
+      }
+    ],
+    "dateAdded": "2026-12-31",
+    "paymentLink": ""
+  },
+  {
+    "id": "nesting-bowls",
+    "name": "Speckled nesting set",
+    "price": null,
+    "status": "available",
+    "category": "Bowls",
+    "dimensions": "[TO FILL IN]",
+    "materials": "[TO FILL IN]",
+    "care": {
+      "food": "[TO FILL IN]",
+      "dishwasher": "[TO FILL IN]",
+      "microwave": "[TO FILL IN]"
+    },
+    "description": "Speckled pale blue bowls that stack inside one another, some with a yellow-green interior or patch.",
+    "photos": [
+      {
+        "src": "images/pieces/nesting-bowls-1.jpg",
+        "width": 1600,
+        "height": 1038,
+        "alt": "Speckled pale blue bowls on a dark wooden table: three nested together, one with a yellow-green interior, and two small pieces stacked rim to rim"
+      },
+      {
+        "src": "images/pieces/nesting-bowls-2.jpg",
+        "width": 1280,
+        "height": 1146,
+        "alt": "The same set seen from above, all nested into concentric rings"
+      }
+    ],
+    "dateAdded": "2026-12-31",
+    "paymentLink": ""
+  },
+  {
+    "id": "blue-cup",
+    "name": "Blue waisted cup",
+    "price": null,
+    "status": "available",
+    "category": "Cups",
+    "dimensions": "[TO FILL IN]",
+    "materials": "[TO FILL IN]",
+    "care": {
+      "food": "[TO FILL IN]",
+      "dishwasher": "[TO FILL IN]",
+      "microwave": "[TO FILL IN]"
+    },
+    "description": "A cup with a narrow waist and a rounded base, in mottled blue with green-brown near the rim.",
+    "photos": [
+      {
+        "src": "images/pieces/blue-cup-1.jpg",
+        "width": 818,
+        "height": 642,
+        "alt": "Small cup with a narrow waist, mottled blue with a green-brown rim, on a wooden table"
+      }
+    ],
+    "dateAdded": "2026-12-31",
+    "paymentLink": ""
+  },
+  {
+    "id": "stacked-bowls",
+    "name": "Wide bowls",
+    "price": null,
+    "status": "available",
+    "category": "Bowls",
+    "dimensions": "[TO FILL IN]",
+    "materials": "[TO FILL IN]",
+    "care": {
+      "food": "[TO FILL IN]",
+      "dishwasher": "[TO FILL IN]",
+      "microwave": "[TO FILL IN]"
+    },
+    "description": "Seven wide, shallow bowls in greens, blues and a dark plum.",
+    "photos": [
+      {
+        "src": "images/pieces/stacked-bowls-1.jpg",
+        "width": 1449,
+        "height": 1600,
+        "alt": "Stack of seven wide, shallow bowls in green, plum and blue, on a wooden table"
+      }
+    ],
+    "dateAdded": "2026-12-31",
+    "paymentLink": ""
+  }
+]
